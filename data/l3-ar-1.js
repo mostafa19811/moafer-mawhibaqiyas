@@ -1,118 +1,703 @@
 window.EXAM={
  "id": 1,
- "title": "اختبار موهبة التدريبي",
+ "title": "المستوى الثالث عربي اختبار 1",
  "level": "المستوى الثالث (الثالث المتوسط والأول الثانوي)",
- "minutes": 30,
+ "minutes": 80,
  "questions": [
   {
-   "q": "ما العدد التالي: 6 ، 9 ، 14 ، 21 ، ؟",
+   "q": "",
+   "img": "img/l3-ar-1-q1.jpg",
+   "ipos": "below",
+   "ialign": "center",
    "opts": [
-    "30",
-    "29",
-    "28",
-    "34"
-   ],
-   "ans": 0,
-   "sol": "الحد = ن² + 5"
-  },
-  {
-   "q": "ما العدد التالي: 4 ، 16 ، 64 ، 256 ، ؟",
-   "opts": [
-    "1024",
-    "1020",
-    "1032",
-    "1028"
-   ],
-   "ans": 0,
-   "sol": "كل عدد = السابق × 4"
-  },
-  {
-   "q": "ما قيمة 20% من 200؟",
-   "opts": [
-    "42",
-    "50",
-    "40",
-    "45"
+    "أ",
+    "ب",
+    "ج",
+    "د"
    ],
    "ans": 2,
-   "sol": "200 × 20/100 = 40"
+   "solimg": "img/l3-ar-1-q1-sol.jpg"
   },
   {
-   "q": "ما قيمة 1/2 من 12؟",
+   "q": "",
+   "img": "img/l3-ar-1-q2.jpg",
+   "ipos": "below",
+   "ialign": "center",
    "opts": [
-    "5",
-    "8",
+    "أ",
+    "ب",
+    "ج",
+    "د"
+   ],
+   "ans": 0,
+   "solimg": "img/l3-ar-1-q2-sol.jpg"
+  },
+  {
+   "q": "",
+   "img": "img/l3-ar-1-q3.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "أ",
+    "ب",
+    "ج",
+    "د"
+   ],
+   "ans": 3,
+   "solimg": "img/l3-ar-1-q3-sol.jpg"
+  },
+  {
+   "q": "",
+   "img": "img/l3-ar-1-q4.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "أ",
+    "ب",
+    "ج",
+    "د"
+   ],
+   "ans": 1,
+   "solimg": "img/l3-ar-1-q4-sol.jpg"
+  },
+  {
+   "q": "",
+   "img": "img/l3-ar-1-q5.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "أ",
+    "ب",
+    "ج",
+    "د"
+   ],
+   "ans": 0,
+   "solimg": "img/l3-ar-1-q5-sol.jpg"
+  },
+  {
+   "q": "",
+   "img": "img/l3-ar-1-q6.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "أ",
+    "ب",
+    "ج",
+    "د"
+   ],
+   "ans": 1,
+   "solimg": "img/l3-ar-1-q6-sol.jpg"
+  },
+  {
+   "q": "",
+   "img": "img/l3-ar-1-q7.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "أ",
+    "ب",
+    "ج",
+    "د"
+   ],
+   "ans": 2,
+   "solimg": "img/l3-ar-1-q7-sol.jpg"
+  },
+  {
+   "q": "",
+   "img": "img/l3-ar-1-q8.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "أ",
+    "ب",
+    "ج",
+    "د"
+   ],
+   "ans": 0,
+   "solimg": "img/l3-ar-1-q8-sol.jpg"
+  },
+  {
+   "q": "",
+   "img": "img/l3-ar-1-q9.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "أ",
+    "ب",
+    "ج",
+    "د"
+   ],
+   "ans": 3,
+   "solimg": "img/l3-ar-1-q9-sol.jpg"
+  },
+  {
+   "q": "",
+   "img": "img/l3-ar-1-q10.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "أ",
+    "ب",
+    "ج",
+    "د"
+   ],
+   "ans": 1,
+   "solimg": "img/l3-ar-1-q10-sol.jpg"
+  },
+  {
+   "q": "",
+   "img": "img/l3-ar-1-q11.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    {
+     "t": "",
+     "img": "img/l3-ar-1-q11-a.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-ar-1-q11-b.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-ar-1-q11-c.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-ar-1-q11-d.jpg"
+    }
+   ],
+   "ans": 2
+  },
+  {
+   "q": "",
+   "img": "img/l3-ar-1-q12.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    {
+     "t": "",
+     "img": "img/l3-ar-1-q12-a.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-ar-1-q12-b.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-ar-1-q12-c.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-ar-1-q12-d.jpg"
+    }
+   ],
+   "ans": 3
+  },
+  {
+   "q": "",
+   "img": "img/l3-ar-1-q13.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    {
+     "t": "",
+     "img": "img/l3-ar-1-q13-a.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-ar-1-q13-b.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-ar-1-q13-c.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-ar-1-q13-d.jpg"
+    }
+   ],
+   "ans": 0
+  },
+  {
+   "q": "",
+   "img": "img/l3-ar-1-q14.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    {
+     "t": "",
+     "img": "img/l3-ar-1-q14-a.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-ar-1-q14-b.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-ar-1-q14-c.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-ar-1-q14-d.jpg"
+    }
+   ],
+   "ans": 3
+  },
+  {
+   "q": "",
+   "img": "img/l3-ar-1-q15.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    {
+     "t": "",
+     "img": "img/l3-ar-1-q15-a.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-ar-1-q15-b.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-ar-1-q15-c.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-ar-1-q15-d.jpg"
+    }
+   ],
+   "ans": 1
+  },
+  {
+   "q": "",
+   "img": "img/l3-ar-1-q16.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    {
+     "t": "",
+     "img": "img/l3-ar-1-q16-a.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-ar-1-q16-b.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-ar-1-q16-c.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-ar-1-q16-d.jpg"
+    }
+   ],
+   "ans": 1
+  },
+  {
+   "q": "",
+   "img": "img/l3-ar-1-q17.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    {
+     "t": "",
+     "img": "img/l3-ar-1-q17-a.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-ar-1-q17-b.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-ar-1-q17-c.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-ar-1-q17-d.jpg"
+    }
+   ],
+   "ans": 3
+  },
+  {
+   "q": "",
+   "img": "img/l3-ar-1-q18.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    {
+     "t": "",
+     "img": "img/l3-ar-1-q18-a.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-ar-1-q18-b.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-ar-1-q18-c.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-ar-1-q18-d.jpg"
+    }
+   ],
+   "ans": 0
+  },
+  {
+   "q": "أنسب عنوان لهذا النص :",
+   "img": "img/l3-ar-1-q19.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    {
+     "t": "",
+     "img": "img/l3-ar-1-q19-a.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-ar-1-q19-b.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-ar-1-q19-c.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-ar-1-q19-d.jpg"
+    }
+   ],
+   "ans": 3
+  },
+  {
+   "q": "يٌفهم من الفقرة أن فوز السلحفاة تحقق ب :",
+   "img": "img/l3-ar-1-q20.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    {
+     "t": "",
+     "img": "img/l3-ar-1-q20-a.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-ar-1-q20-b.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-ar-1-q20-c.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-ar-1-q20-d.jpg"
+    }
+   ],
+   "ans": 1
+  },
+  {
+   "q": "",
+   "img": "img/l3-ar-1-q21.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "ا",
+    "ب",
+    "ج",
+    "د"
+   ],
+   "ans": 1
+  },
+  {
+   "q": "",
+   "img": "img/l3-ar-1-q22.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "ا",
+    "ب",
+    "ج",
+    "د"
+   ],
+   "ans": 2
+  },
+  {
+   "q": "",
+   "img": "img/l3-ar-1-q23.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "ا",
+    "ب",
+    "ج",
+    "د"
+   ],
+   "ans": 3
+  },
+  {
+   "q": "",
+   "img": "img/l3-ar-1-q24.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "ا",
+    "ب",
+    "ج",
+    "د"
+   ],
+   "ans": 1
+  },
+  {
+   "q": "",
+   "img": "img/l3-ar-1-q25.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "ا",
+    "ب",
+    "ج",
+    "د"
+   ],
+   "ans": 3
+  },
+  {
+   "q": "",
+   "img": "img/l3-ar-1-q26.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "ا",
+    "ب",
+    "ج",
+    "د"
+   ],
+   "ans": 2
+  },
+  {
+   "q": "",
+   "img": "img/l3-ar-1-q27.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "ا",
+    "ب",
+    "ج",
+    "د"
+   ],
+   "ans": 1
+  },
+  {
+   "q": "",
+   "img": "img/l3-ar-1-q28.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "ا",
+    "ب",
+    "ج",
+    "د"
+   ],
+   "ans": 2
+  },
+  {
+   "q": "",
+   "img": "img/l3-ar-1-q29.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "ا",
+    "ب",
+    "ج",
+    "د"
+   ],
+   "ans": 2
+  },
+  {
+   "q": "",
+   "img": "img/l3-ar-1-q30.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "ا",
+    "ب",
+    "ج",
+    "د"
+   ],
+   "ans": 3
+  },
+  {
+   "q": "",
+   "img": "img/l3-ar-1-q31.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    {
+     "t": "",
+     "img": "img/l3-ar-1-q31-a.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-ar-1-q31-b.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-ar-1-q31-c.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-ar-1-q31-d.jpg"
+    }
+   ],
+   "ans": 3,
+   "solimg": "img/l3-ar-1-q31-sol.jpg"
+  },
+  {
+   "q": "",
+   "img": "img/l3-ar-1-q32.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
     "6",
-    "7"
-   ],
-   "ans": 2,
-   "sol": "12 ÷ 2 × 1 = 6"
-  },
-  {
-   "q": "عمر الأب 3 أمثال عمر ابنه، ومجموع عمريهما 36 سنة. كم عمر الابن؟",
-   "opts": [
-    "12",
-    "19",
-    "9",
-    "11"
-   ],
-   "ans": 2,
-   "sol": "4 × العمر = 36، فالعمر = 9"
-  },
-  {
-   "q": "إذا كان 3س + 4 = 28 فما قيمة س؟",
-   "opts": [
-    "11",
     "8",
-    "18",
-    "9"
+    "10",
+    "12"
    ],
-   "ans": 1,
-   "sol": "س = (28 − 4) ÷ 3 = 8"
+   "ans": 0
   },
   {
-   "q": "مستطيل طوله 14 سم وعرضه 12 سم. ما مساحته بالسنتيمتر المربع؟",
+   "q": "",
+   "img": "img/l3-ar-1-q33.jpg",
+   "ipos": "below",
+   "ialign": "center",
    "opts": [
-    "168",
-    "180",
-    "182",
-    "170"
+    "25",
+    "15",
+    "10",
+    "5"
+   ],
+   "ans": 2,
+   "solimg": "img/l3-ar-1-q33-sol.jpg"
+  },
+  {
+   "q": "",
+   "img": "img/l3-ar-1-q34.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "3",
+    "4",
+    "5",
+    "6"
    ],
    "ans": 0,
-   "sol": "14 × 12 = 168"
+   "solimg": "img/l3-ar-1-q34-sol.jpg"
   },
   {
-   "q": "أيّ الكلمات التالية تختلف عن البقية؟",
+   "q": "",
+   "img": "img/l3-ar-1-q35.jpg",
+   "ipos": "below",
+   "ialign": "center",
    "opts": [
-    "برتقال",
-    "كوسة",
-    "عنب",
-    "مشمش"
+    "2,3",
+    "2,4",
+    "1,3",
+    "1,4"
+   ],
+   "ans": 3,
+   "solimg": "img/l3-ar-1-q35-sol.jpg"
+  },
+  {
+   "q": "",
+   "img": "img/l3-ar-1-q36.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    {
+     "t": "",
+     "img": "img/l3-ar-1-q36-a.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-ar-1-q36-b.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-ar-1-q36-c.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-ar-1-q36-d.jpg"
+    }
+   ],
+   "ans": 3,
+   "solimg": "img/l3-ar-1-q36-sol.jpg"
+  },
+  {
+   "q": "",
+   "img": "img/l3-ar-1-q37.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "400 N",
+    "80 N",
+    "100 N",
+    "200 N"
    ],
    "ans": 1,
-   "sol": "الكلمة المختلفة من تصنيف آخر"
+   "solimg": "img/l3-ar-1-q37-sol.jpg"
   },
   {
-   "q": "عين : ترى ، مفتاح : ؟",
+   "q": "",
+   "img": "img/l3-ar-1-q38.jpg",
+   "ipos": "below",
+   "ialign": "center",
    "opts": [
-    "يقطع",
-    "يفتح",
-    "تخيط",
-    "تسمع"
+    {
+     "t": "",
+     "img": "img/l3-ar-1-q38-a.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-ar-1-q38-b.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-ar-1-q38-c.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-ar-1-q38-d.jpg"
+    }
    ],
    "ans": 1,
-   "sol": "لكل أداة وظيفتها"
+   "solimg": "img/l3-ar-1-q38-sol.jpg"
   },
   {
-   "q": "ما ناتج 14 × 18؟",
+   "q": "",
+   "img": "img/l3-ar-1-q39.jpg",
+   "ipos": "below",
+   "ialign": "center",
    "opts": [
-    "252",
-    "270",
-    "262",
-    "266"
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "ans": 2,
+   "solimg": "img/l3-ar-1-q39-sol.jpg"
+  },
+  {
+   "q": "",
+   "img": "img/l3-ar-1-q40.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "A",
+    "C",
+    "D",
+    "G"
    ],
    "ans": 0,
-   "sol": "14 × 18 = 252"
+   "solimg": "img/l3-ar-1-q40-sol.jpg"
   }
  ]
 };

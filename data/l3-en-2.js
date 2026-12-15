@@ -1,118 +1,634 @@
 window.EXAM={
  "id": 2,
- "title": "Mawhiba Practice Exam",
+ "title": "MENTAL 2",
  "level": "Level 3 (Intermediate 3 and Secondary 1)",
- "minutes": 30,
+ "minutes": 80,
  "questions": [
   {
-   "q": "What comes next: 6, 9, 14, 21, ?",
+   "q": "",
+   "img": "img/l3-en-2-q1.jpg",
+   "ipos": "below",
+   "ialign": "center",
    "opts": [
-    "32",
-    "26",
-    "34",
-    "30"
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "ans": 0
+  },
+  {
+   "q": "",
+   "img": "img/l3-en-2-q2.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "ans": 0
+  },
+  {
+   "q": "",
+   "img": "img/l3-en-2-q3.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "ans": 1
+  },
+  {
+   "q": "",
+   "img": "img/l3-en-2-q4.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "ans": 2
+  },
+  {
+   "q": "",
+   "img": "img/l3-en-2-q5.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "A",
+    "B",
+    "B",
+    "C"
+   ],
+   "ans": 1
+  },
+  {
+   "q": "",
+   "img": "img/l3-en-2-q6.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "ans": 0
+  },
+  {
+   "q": "",
+   "img": "img/l3-en-2-q7.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "ans": 0
+  },
+  {
+   "q": "",
+   "img": "img/l3-en-2-q8.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "ans": 3
+  },
+  {
+   "q": "",
+   "img": "img/l3-en-2-q9.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "ans": 3
+  },
+  {
+   "q": "",
+   "img": "img/l3-en-2-q10.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "ans": 2
+  },
+  {
+   "q": "",
+   "img": "img/l3-en-2-q11.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "ans": 2
+  },
+  {
+   "q": "",
+   "img": "img/l3-en-2-q12.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "ans": 1
+  },
+  {
+   "q": "",
+   "img": "img/l3-en-2-q13.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "ans": 3
+  },
+  {
+   "q": "",
+   "img": "img/l3-en-2-q14.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "ans": 3
+  },
+  {
+   "q": "",
+   "img": "img/l3-en-2-q15.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "ans": 2
+  },
+  {
+   "q": "",
+   "img": "img/l3-en-2-q16.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "ans": 3
+  },
+  {
+   "q": "",
+   "img": "img/l3-en-2-q17.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "ans": 1
+  },
+  {
+   "q": "",
+   "img": "img/l3-en-2-q18.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "ans": 2
+  },
+  {
+   "q": "",
+   "img": "img/l3-en-2-q19.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "ans": 1
+  },
+  {
+   "q": "",
+   "img": "img/l3-en-2-q20.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "ans": 2
+  },
+  {
+   "q": "",
+   "img": "img/l3-en-2-q21.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "ans": 3
+  },
+  {
+   "q": "",
+   "img": "img/l3-en-2-q22.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "ans": 0
+  },
+  {
+   "q": "",
+   "img": "img/l3-en-2-q23.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "ans": 3
+  },
+  {
+   "q": "",
+   "img": "img/l3-en-2-q24.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "ans": 2
+  },
+  {
+   "q": "",
+   "img": "img/l3-en-2-q25.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "ans": 0
+  },
+  {
+   "q": "",
+   "img": "img/l3-en-2-q26.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "ans": 3
+  },
+  {
+   "q": "",
+   "img": "img/l3-en-2-q27.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "ans": 0
+  },
+  {
+   "q": "",
+   "img": "img/l3-en-2-q28.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "ans": 3
+  },
+  {
+   "q": "",
+   "img": "img/l3-en-2-q29.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "ans": 2
+  },
+  {
+   "q": "",
+   "img": "img/l3-en-2-q30.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "ans": 1
+  },
+  {
+   "q": "",
+   "img": "img/l3-en-2-q31.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    {
+     "t": "",
+     "img": "img/l3-en-2-q31-a.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-en-2-q31-b.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-en-2-q31-c.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-en-2-q31-d.jpg"
+    }
    ],
    "ans": 3,
-   "sol": "Term = n² + 5."
+   "solimg": "img/l3-en-2-q31-sol.jpg"
   },
   {
-   "q": "What comes next: 4, 8, 16, 32, ?",
+   "q": "",
+   "img": "img/l3-en-2-q32.jpg",
+   "ipos": "below",
+   "ialign": "center",
    "opts": [
-    "74",
-    "68",
-    "64",
-    "54"
+    {
+     "t": "",
+     "img": "img/l3-en-2-q32-a.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-en-2-q32-b.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-en-2-q32-c.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-en-2-q32-d.jpg"
+    }
    ],
    "ans": 2,
-   "sol": "Each term = previous × 2."
+   "solimg": "img/l3-en-2-q32-sol.jpg"
   },
   {
-   "q": "What is 15% of 80?",
+   "q": "",
+   "img": "img/l3-en-2-q33.jpg",
+   "ipos": "below",
+   "ialign": "center",
    "opts": [
-    "14",
-    "17",
-    "7",
-    "12"
-   ],
-   "ans": 3,
-   "sol": "80 × 15/100 = 12"
-  },
-  {
-   "q": "What is 3/4 of 12?",
-   "opts": [
-    "6",
-    "12",
-    "9",
-    "11"
-   ],
-   "ans": 2,
-   "sol": "12 ÷ 4 × 3 = 9"
-  },
-  {
-   "q": "A father is 3 times as old as his son. Together they are 40. How old is the son?",
-   "opts": [
-    "13",
-    "10",
-    "8",
-    "20"
+    {
+     "t": "",
+     "img": "img/l3-en-2-q33-a.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-en-2-q33-b.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-en-2-q33-c.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-en-2-q33-d.jpg"
+    }
    ],
    "ans": 1,
-   "sol": "4 × age = 40, so the son is 10."
+   "solimg": "img/l3-en-2-q33-sol.jpg"
   },
   {
-   "q": "If 3x + 8 = 44, what is x?",
+   "q": "",
+   "img": "img/l3-en-2-q34.jpg",
+   "ipos": "below",
+   "ialign": "center",
    "opts": [
-    "12",
-    "22",
-    "10",
-    "11"
-   ],
-   "ans": 0,
-   "sol": "x = (44 − 8) ÷ 3 = 12"
-  },
-  {
-   "q": "A rectangle is 4 cm long and 14 cm wide. What is its area in cm²?",
-   "opts": [
-    "52",
-    "70",
-    "58",
-    "56"
+    "A",
+    "B",
+    "C",
+    "D"
    ],
    "ans": 3,
-   "sol": "4 × 14 = 56"
+   "solimg": "img/l3-en-2-q34-sol.jpg"
   },
   {
-   "q": "Which word does not belong with the others?",
+   "q": "",
+   "img": "img/l3-en-2-q35.jpg",
+   "ipos": "below",
+   "ialign": "center",
    "opts": [
-    "cucumber",
-    "ship",
-    "bicycle",
-    "car"
+    {
+     "t": "",
+     "img": "img/l3-en-2-q35-a.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-en-2-q35-b.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-en-2-q35-c.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-en-2-q35-d.jpg"
+    }
    ],
-   "ans": 0,
-   "sol": "The odd one belongs to a different category."
+   "ans": 2,
+   "solimg": "img/l3-en-2-q35-sol.jpg"
   },
   {
-   "q": "eye : sees , spoon : ?",
+   "q": "",
+   "img": "img/l3-en-2-q36.jpg",
+   "ipos": "below",
+   "ialign": "center",
    "opts": [
-    "is used to eat",
-    "cuts",
-    "hears",
-    "sweeps"
-   ],
-   "ans": 0,
-   "sol": "Each tool has its function."
-  },
-  {
-   "q": "What is 13 × 22?",
-   "opts": [
-    "276",
-    "264",
-    "273",
-    "286"
+    {
+     "t": "",
+     "img": "img/l3-en-2-q36-a.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-en-2-q36-b.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-en-2-q36-c.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-en-2-q36-d.jpg"
+    }
    ],
    "ans": 3,
-   "sol": "13 × 22 = 286"
+   "solimg": "img/l3-en-2-q36-sol.jpg"
+  },
+  {
+   "q": "",
+   "img": "img/l3-en-2-q37.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    {
+     "t": "",
+     "img": "img/l3-en-2-q37-a.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-en-2-q37-b.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-en-2-q37-c.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-en-2-q37-d.jpg"
+    }
+   ],
+   "ans": 0,
+   "solimg": "img/l3-en-2-q37-sol.jpg"
+  },
+  {
+   "q": "",
+   "img": "img/l3-en-2-q38.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "32",
+    "50",
+    "100",
+    "200"
+   ],
+   "ans": 3,
+   "solimg": "img/l3-en-2-q38-sol.jpg"
+  },
+  {
+   "q": "",
+   "img": "img/l3-en-2-q39.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    {
+     "t": "",
+     "img": "img/l3-en-2-q39-a.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-en-2-q39-b.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-en-2-q39-c.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-en-2-q39-d.jpg"
+    }
+   ],
+   "ans": 3,
+   "solimg": "img/l3-en-2-q39-sol.jpg"
+  },
+  {
+   "q": "",
+   "img": "img/l3-en-2-q40.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    {
+     "t": "",
+     "img": "img/l3-en-2-q40-a.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-en-2-q40-b.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-en-2-q40-c.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-en-2-q40-d.jpg"
+    }
+   ],
+   "ans": 0,
+   "solimg": "img/l3-en-2-q40-sol.jpg"
   }
  ]
 };

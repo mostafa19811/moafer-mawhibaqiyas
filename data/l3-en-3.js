@@ -1,118 +1,610 @@
 window.EXAM={
  "id": 3,
- "title": "Mawhiba Practice Exam",
+ "title": "MENTAL 3",
  "level": "Level 3 (Intermediate 3 and Secondary 1)",
- "minutes": 30,
+ "minutes": 80,
  "questions": [
   {
-   "q": "What comes next: 1, 4, 9, 16, ?",
+   "q": "",
+   "img": "img/l3-en-3-q1.jpg",
+   "ipos": "below",
+   "ialign": "center",
    "opts": [
-    "27",
-    "25",
-    "23",
-    "26"
+    "A",
+    "B",
+    "C",
+    "D"
    ],
-   "ans": 1,
-   "sol": "Term = n² + 0."
+   "ans": 3
   },
   {
-   "q": "What comes next: 6, 24, 96, 384, ?",
+   "q": "",
+   "img": "img/l3-en-3-q2.jpg",
+   "ipos": "below",
+   "ialign": "center",
    "opts": [
-    "1546",
-    "1532",
-    "1542",
-    "1536"
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "ans": 0
+  },
+  {
+   "q": "",
+   "img": "img/l3-en-3-q3.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "ans": 2
+  },
+  {
+   "q": "",
+   "img": "img/l3-en-3-q4.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "ans": 2
+  },
+  {
+   "q": "",
+   "img": "img/l3-en-3-q5.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "ans": 2
+  },
+  {
+   "q": "",
+   "img": "img/l3-en-3-q6.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "ans": 1
+  },
+  {
+   "q": "",
+   "img": "img/l3-en-3-q7.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "A",
+    "C",
+    "C",
+    "D"
+   ],
+   "ans": 1
+  },
+  {
+   "q": "",
+   "img": "img/l3-en-3-q8.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "ans": 2
+  },
+  {
+   "q": "",
+   "img": "img/l3-en-3-q9.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "ans": 1
+  },
+  {
+   "q": "",
+   "img": "img/l3-en-3-q10.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "ans": 0
+  },
+  {
+   "q": "",
+   "img": "img/l3-en-3-q11.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "ans": 1
+  },
+  {
+   "q": "",
+   "img": "img/l3-en-3-q12.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "ans": 1
+  },
+  {
+   "q": "",
+   "img": "img/l3-en-3-q13.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "ans": 2
+  },
+  {
+   "q": "",
+   "img": "img/l3-en-3-q14.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "ans": 1
+  },
+  {
+   "q": "",
+   "img": "img/l3-en-3-q15.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "ans": 2
+  },
+  {
+   "q": "",
+   "img": "img/l3-en-3-q16.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "ans": 3
+  },
+  {
+   "q": "",
+   "img": "img/l3-en-3-q17.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "ans": 3
+  },
+  {
+   "q": "",
+   "img": "img/l3-en-3-q18.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "ans": 2
+  },
+  {
+   "q": "",
+   "img": "img/l3-en-3-q19.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "ans": 1
+  },
+  {
+   "q": "",
+   "img": "img/l3-en-3-q20.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "ans": 0
+  },
+  {
+   "q": "",
+   "img": "img/l3-en-3-q21.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "ans": 3
+  },
+  {
+   "q": "",
+   "img": "img/l3-en-3-q22.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "ans": 0
+  },
+  {
+   "q": "",
+   "img": "img/l3-en-3-q23.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "ans": 3
+  },
+  {
+   "q": "",
+   "img": "img/l3-en-3-q24.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "ans": 2
+  },
+  {
+   "q": "",
+   "img": "img/l3-en-3-q25.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "ans": 0
+  },
+  {
+   "q": "",
+   "img": "img/l3-en-3-q26.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "ans": 3
+  },
+  {
+   "q": "",
+   "img": "img/l3-en-3-q27.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "ans": 0
+  },
+  {
+   "q": "",
+   "img": "img/l3-en-3-q28.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "ans": 3
+  },
+  {
+   "q": "",
+   "img": "img/l3-en-3-q29.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "ans": 2
+  },
+  {
+   "q": "",
+   "img": "img/l3-en-3-q30.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "ans": 1
+  },
+  {
+   "q": "",
+   "img": "img/l3-en-3-q31.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    {
+     "t": "",
+     "img": "img/l3-en-3-q31-a.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-en-3-q31-b.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-en-3-q31-c.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-en-3-q31-d.jpg"
+    }
    ],
    "ans": 3,
-   "sol": "Each term = previous × 4."
+   "solimg": "img/l3-en-3-q31-sol.jpg"
   },
   {
-   "q": "What is 15% of 40?",
+   "q": "",
+   "img": "img/l3-en-3-q32.jpg",
+   "ipos": "below",
+   "ialign": "center",
    "opts": [
-    "1",
-    "6",
-    "11",
-    "8"
-   ],
-   "ans": 1,
-   "sol": "40 × 15/100 = 6"
-  },
-  {
-   "q": "What is 1/5 of 55?",
-   "opts": [
-    "22",
-    "13",
-    "11",
-    "12"
+    {
+     "t": "",
+     "img": "img/l3-en-3-q32-a.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-en-3-q32-b.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-en-3-q32-c.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-en-3-q32-d.jpg"
+    }
    ],
    "ans": 2,
-   "sol": "55 ÷ 5 × 1 = 11"
+   "solimg": "img/l3-en-3-q32-sol.jpg"
   },
   {
-   "q": "A father is 3 times as old as his son. Together they are 40. How old is the son?",
+   "q": "",
+   "img": "img/l3-en-3-q33.jpg",
+   "ipos": "below",
+   "ialign": "center",
    "opts": [
     "10",
-    "8",
-    "13",
-    "12"
+    "11",
+    "12",
+    "13"
    ],
    "ans": 0,
-   "sol": "4 × age = 40, so the son is 10."
+   "solimg": "img/l3-en-3-q33-sol.jpg"
   },
   {
-   "q": "If 5x + 1 = 16, what is x?",
+   "q": "",
+   "img": "img/l3-en-3-q34.jpg",
+   "ipos": "below",
+   "ialign": "center",
    "opts": [
-    "4",
-    "1",
-    "3",
-    "6"
+    {
+     "t": "",
+     "img": "img/l3-en-3-q34-a.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-en-3-q34-b.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-en-3-q34-c.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-en-3-q34-d.jpg"
+    }
    ],
    "ans": 2,
-   "sol": "x = (16 − 1) ÷ 5 = 3"
+   "solimg": "img/l3-en-3-q34-sol.jpg"
   },
   {
-   "q": "A rectangle is 9 cm long and 11 cm wide. What is its area in cm²?",
+   "q": "",
+   "img": "img/l3-en-3-q35.jpg",
+   "ipos": "below",
+   "ialign": "center",
    "opts": [
-    "110",
-    "99",
-    "101",
-    "88"
+    {
+     "t": "",
+     "img": "img/l3-en-3-q35-a.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-en-3-q35-b.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-en-3-q35-c.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-en-3-q35-d.jpg"
+    }
    ],
    "ans": 1,
-   "sol": "9 × 11 = 99"
+   "solimg": "img/l3-en-3-q35-sol.jpg"
   },
   {
-   "q": "Which word does not belong with the others?",
+   "q": "",
+   "img": "img/l3-en-3-q36.jpg",
+   "ipos": "below",
+   "ialign": "center",
    "opts": [
-    "wolf",
-    "cow",
-    "onion",
-    "horse"
+    {
+     "t": "",
+     "img": "img/l3-en-3-q36-a.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-en-3-q36-b.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-en-3-q36-c.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-en-3-q36-d.jpg"
+    }
    ],
-   "ans": 2,
-   "sol": "The odd one belongs to a different category."
+   "ans": 3,
+   "solimg": "img/l3-en-3-q36-sol.jpg"
   },
   {
-   "q": "pen : writes , needle : ?",
+   "q": "",
+   "img": "img/l3-en-3-q37.jpg",
+   "ipos": "below",
+   "ialign": "center",
    "opts": [
-    "hears",
-    "opens",
-    "sews",
-    "sees"
+    {
+     "t": "",
+     "img": "img/l3-en-3-q37-a.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-en-3-q37-b.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-en-3-q37-c.jpg"
+    },
+    {
+     "t": "",
+     "img": "img/l3-en-3-q37-d.jpg"
+    }
    ],
    "ans": 2,
-   "sol": "Each tool has its function."
+   "solimg": "img/l3-en-3-q37-sol.jpg"
   },
   {
-   "q": "What is 18 × 12?",
+   "q": "",
+   "img": "img/l3-en-3-q38.jpg",
+   "ipos": "below",
+   "ialign": "center",
    "opts": [
-    "198",
-    "234",
-    "216",
-    "226"
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "ans": 0,
+   "solimg": "img/l3-en-3-q38-sol.jpg"
+  },
+  {
+   "q": "",
+   "img": "img/l3-en-3-q39.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "1 cm",
+    "2 cm",
+    "4 cm",
+    "6 cm"
+   ],
+   "ans": 1,
+   "solimg": "img/l3-en-3-q39-sol.jpg"
+  },
+  {
+   "q": "",
+   "img": "img/l3-en-3-q40.jpg",
+   "ipos": "below",
+   "ialign": "center",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D"
    ],
    "ans": 2,
-   "sol": "18 × 12 = 216"
+   "solimg": "img/l3-en-3-q40-sol.jpg"
   }
  ]
 };
