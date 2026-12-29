@@ -1,0 +1,54 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0f3d2e"><meta name="robots" content="noindex,follow"><link rel="icon" type="image/png" href="https://www.moaferacademy.com/favicon.png"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;800&display=swap"><title>تشخيص قصير — مقياس موهبة | أكاديمية معافر</title>
+<style>
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:Cairo,system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;background:#f4f7f5;color:#12352a;line-height:1.7}
+.bar{background:#0f3d2e;color:#fff;text-align:center;padding:10px 14px;font-weight:600}
+main{max-width:760px;margin:0 auto;padding:18px 14px calc(28px + env(safe-area-inset-bottom))}
+.dhead{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
+.dhead h1{font-size:1.35rem;margin:6px 0}
+.dtimer{background:#fff;border:1px solid #d7e2dc;border-radius:999px;padding:4px 14px;font-weight:700;font-variant-numeric:tabular-nums}
+.dsecs{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:12px 0}
+@media(min-width:640px){.dsecs{grid-template-columns:repeat(4,1fr)}}
+.dsec{font:inherit;cursor:pointer;background:#fff;border:2px solid #d7e2dc;border-radius:14px;padding:10px 8px;min-height:56px;color:inherit;text-align:center}
+.dsec b{display:block;font-size:.92rem;line-height:1.45}.dsec small{color:#5b7268;font-weight:700}
+.dsec.on{border-color:#0f3d2e;background:#e8f3ee}
+.dprog{height:10px;background:#dde7e1;border-radius:999px;overflow:hidden}
+.dprog i{display:block;height:100%;background:#c9a227;transition:width .25s}
+.dprog.sm{height:7px;margin-top:4px}
+.dcount{color:#42594f;margin:8px 2px}
+.dcard{background:#fff;border:1px solid #d7e2dc;border-radius:18px;padding:20px 18px;box-shadow:0 6px 20px rgba(15,61,46,.08)}
+.dcard.center{text-align:center}
+.dskill{color:#8a6d1c;font-weight:700;margin:0 0 8px;font-size:.95rem}
+.dq{font-size:1.15rem;font-weight:600;white-space:pre-wrap;overflow-wrap:anywhere}
+.dimg{display:block;max-width:100%;height:auto;margin:12px auto;border-radius:10px}
+.dimg.oimg{max-height:180px;margin:6px auto}
+.dopts{display:grid;gap:10px;margin-top:16px}
+.dopt{font:inherit;cursor:pointer;display:flex;align-items:center;gap:12px;width:100%;min-height:56px;text-align:start;background:#fbfcfb;border:2px solid #d7e2dc;border-radius:14px;padding:12px 14px;color:inherit}
+.dopt i{flex:0 0 auto;width:34px;height:34px;border-radius:50%;background:#e8f3ee;color:#0f3d2e;font-style:normal;font-weight:800;display:flex;align-items:center;justify-content:center}
+.dopt.sel{border-color:#0f3d2e;background:#e8f3ee}
+.dopt.sel i{background:#0f3d2e;color:#fff}
+.dnav{display:flex;gap:10px;margin-top:16px}
+.dbtn{font:inherit;cursor:pointer;flex:1;display:inline-block;text-align:center;min-height:52px;padding:12px 18px;border-radius:14px;border:2px solid #0f3d2e;background:#fff;color:#0f3d2e;font-weight:800;text-decoration:none}
+.dbtn.pri{background:#0f3d2e;color:#fff}
+.dbtn:disabled{opacity:.4;cursor:default}
+.dsubmit-link{font:inherit;cursor:pointer;display:block;margin:14px auto 0;background:none;border:0;color:#0f3d2e;font-weight:700;text-decoration:underline;min-height:44px}
+.dscore{font-size:2.6rem;font-weight:800;color:#0f3d2e;line-height:1.2}
+.dpct{font-size:1.3rem;font-weight:700;margin:0 0 10px}
+.dskills{text-align:start;display:grid;gap:12px;margin:12px 0}
+.dskill-row{display:grid;grid-template-columns:1fr auto;gap:4px 12px;align-items:center}
+.dskill-row .dprog{grid-column:1/-1}
+.dlinks{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:18px}
+.dlinks .dbtn{flex:1 1 200px}
+.dreview{display:grid;gap:12px;margin-top:14px}
+.drev{background:#fff;border:1px solid #d7e2dc;border-inline-start:6px solid #b3261e;border-radius:14px;padding:14px 16px}
+.drev.y{border-inline-start-color:#1e7d46}
+.center{text-align:center}
+footer{text-align:center;color:#5b7268;padding:18px;font-size:.92rem}
+button:focus-visible,a:focus-visible{outline:3px solid #c9a227;outline-offset:2px}
+</style></head><body>
+<div class="bar">المشروع الوطني للتعرف على الموهوبين (مقياس موهبة)</div>
+<main id="diag-app"><section class="dcard center"><p>جارٍ التحميل…</p></section></main>
+<footer>نماذج تدريبية غير رسمية من أكاديمية معافر</footer>
+<script src="nsmo.js"></script>
+<script src="diagnostic.js"></script>
+</body></html>
