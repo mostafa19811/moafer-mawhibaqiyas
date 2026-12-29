@@ -34,7 +34,7 @@ const PWH=window.NSMO_PW||{},UK='mawhiba_unlock';
 function norm(p){return String(p).trim().replace(/[٠-٩]/g,function(d){return d.charCodeAt(0)-1632}).toLowerCase()}
 function hp(l,p){return sha256(unescape(encodeURIComponent('mawhiba|L'+l+'|'+norm(p))))}
 function ugot(){try{return JSON.parse(sessionStorage.getItem(UK))||{}}catch(e){return{}}}
-const N={BASE,LV,
+const N={BASE,LV,SB:{base:'https://utvfrsmyilijkkdrjeop.supabase.co/rest/v1',key:SB_KEY},
  get(){try{return JSON.parse(localStorage.getItem(K))}catch(e){return null}},
  set(s){try{localStorage.setItem(K,JSON.stringify(s))}catch(e){}},
  payload:prospectPayload,
